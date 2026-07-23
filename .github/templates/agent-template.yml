@@ -1,0 +1,8 @@
+title: "Sample AI Agent Prompt"
+category: "Security Operations"
+tech_tags:
+  - "AWS"
+  - "CrowdStrike"
+description: "Brief description of the agent prompt functionality."
+prompt: |
+  You are a SOC Assistant Agent...
